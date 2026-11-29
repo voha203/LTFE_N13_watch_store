@@ -30,6 +30,9 @@
 }
 
 .compare-clear-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     padding: 8px 16px;
     background: #fef2f2;
     color: #dc2626;
@@ -46,9 +49,13 @@
 }
 
 .compare-add-more-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     padding: 8px 16px;
     background: #17654e;
     color: #ffffff;
+    border: 1px solid #17654e;
     border-radius: 8px;
     font-size: 13px;
     font-weight: 600;
@@ -101,8 +108,9 @@
 
 .compare-table {
     width: 100%;
-    min-width: 720px;
+    min-width: 780px;
     border-collapse: collapse;
+    table-layout: fixed;
 }
 
 .compare-table th,
@@ -111,6 +119,7 @@
     text-align: left;
     border-bottom: 1px solid #f3f4f6;
     vertical-align: middle;
+    overflow-wrap: break-word;
 }
 
 .compare-table th.compare-spec-name {
@@ -127,11 +136,13 @@
     box-shadow: 2px 0 5px rgba(0, 0, 0, 0.04);
 }
 
-.compare-product-col {
+.compare-table td.compare-product-col {
     width: calc((100% - 180px) / 3);
     min-width: 200px;
     position: relative;
     background: #ffffff;
+    vertical-align: top;
+    height: 1px;
 }
 
 .compare-card-head {
@@ -139,11 +150,13 @@
     flex-direction: column;
     align-items: center;
     text-align: center;
+    height: 100%;
     padding-top: 8px;
 }
 
 .compare-remove-btn {
     align-self: flex-end;
+    flex-shrink: 0;
     background: #f3f4f6;
     border: none;
     color: #6b7280;
@@ -167,6 +180,7 @@
 .compare-img-wrap {
     width: 140px;
     height: 140px;
+    flex-shrink: 0;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -183,11 +197,17 @@
 }
 
 .compare-item-name {
+    width: 100%;
     font-size: 16px;
     font-weight: 700;
     color: #111827;
     margin-bottom: 8px;
     line-height: 1.35;
+    min-height: calc(1.35em * 2);
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
 }
 
 .compare-item-name a {
@@ -198,21 +218,34 @@
     color: #17654e;
 }
 
+.compare-price-group {
+    width: 100%;
+    margin-bottom: 12px;
+}
+
 .compare-item-price {
     color: #dc2626;
     font-size: 18px;
     font-weight: 800;
+    line-height: 1.3;
     margin-bottom: 4px;
 }
 
 .compare-item-old-price {
     color: #9ca3af;
     font-size: 13px;
+    line-height: 1.3;
+    min-height: 1.3em;
     text-decoration: line-through;
-    margin-bottom: 12px;
+}
+
+.compare-item-old-price--empty {
+    visibility: hidden;
+    text-decoration: none;
 }
 
 .compare-cart-btn {
+    margin-top: auto;
     width: 100%;
     padding: 10px 16px;
     background: #17654e;
@@ -260,7 +293,8 @@
     justify-content: center;
     text-align: center;
     background: #fafafa;
-    min-height: 240px;
+    height: 100%;
+    min-height: 280px;
     text-decoration: none;
     color: #6b7280;
     transition: all 0.2s;

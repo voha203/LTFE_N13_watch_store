@@ -30,7 +30,7 @@ export default function BlogPage() {
             ) : (
                 <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '24px' }}>
                     {posts.map((post, index) => (
-                        <BlogCard key={index} post={post} />
+                        <BlogCard key={post.slug || index} post={post} />
                     ))}
                 </div>
             )}

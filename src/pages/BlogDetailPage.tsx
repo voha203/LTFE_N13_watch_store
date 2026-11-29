@@ -5,19 +5,30 @@ import type { BlogPost } from '../types/BlogPost';
 
 export default function BlogDetailPage() {
     const { slug } = useParams<{ slug: string }>();
-    const [post, setPost] = useState<BlogPost | null>(null);
-    const [loading, setLoading] = useState<boolean>(true);
+    const [loaded, setLoaded] = useState<{ slug: string | null | undefined; post: BlogPost | null }>({
+        slug: null,
+        post: null,
+    });
+
+    const loading = loaded.slug !== slug;
+    const post = loaded.slug === slug ? loaded.post : null;
 
     useEffect(() => {
+        let isMounted = true;
         fetchRssBlog()
             .then((posts) => {
-                const found = posts.find((p) => p.slug === slug);
-                setPost(found || null);
-                setLoading(false);
+                if (!isMounted) return;
+                const found = posts.find((p) => p.slug === slug) || null;
+                setLoaded({ slug, post: found });
             })
             .catch(() => {
-                setLoading(false);
+                if (!isMounted) return;
+                setLoaded({ slug, post: null });
             });
+
+        return () => {
+            isMounted = false;
+        };
     }, [slug]);
 
     if (loading) {

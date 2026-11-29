@@ -34,6 +34,11 @@ export const fetchRssBlog = async (): Promise<BlogPost[]> => {
         const strData = await response.text();
         const parser = new DOMParser();
         const xmlDoc = parser.parseFromString(strData, 'application/xml');
+        const parserError = xmlDoc.querySelector('parsererror');
+        if (parserError) {
+            console.error('Lỗi cú pháp XML trong blog.xml:', parserError.textContent);
+            return [];
+        }
 
         const items = xmlDoc.querySelectorAll('item');
         const posts: BlogPost[] = [];
@@ -46,6 +51,7 @@ export const fetchRssBlog = async (): Promise<BlogPost[]> => {
 
             const contentNode =
                 item.querySelector('content\\:encoded') ||
+                item.getElementsByTagName('content:encoded')[0] ||
                 item.querySelector('encoded') ||
                 item.querySelector('content') ||
                 item.querySelector('description');
