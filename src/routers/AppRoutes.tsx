@@ -12,6 +12,7 @@ import NotFoundPage from '../pages/NotFoundPage';
 import RegisterPage from '../pages/RegisterPage';
 import ForgotPasswordPage from '../pages/ForgotPasswordPage';
 import ProtectedRoute from './ProtectedRoute';
+import OrdersPage from '../pages/OrdersPage'
 
 export default function AppRoutes() {
   return (
@@ -28,6 +29,8 @@ export default function AppRoutes() {
           <Route element={<ProtectedRoute />}>
             <Route path="/cart" element={<CartPage />} />
             <Route path="/checkout" element={<CheckoutPage />} />
+            <Route path="/orders" element={<OrdersPage />} />
+
           </Route>
 
           <Route path="*" element={<NotFoundPage />} />
