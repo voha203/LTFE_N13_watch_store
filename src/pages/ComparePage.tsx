@@ -109,16 +109,27 @@ export default function ComparePage() {
                                             />
                                         </div>
                                         <h3 className="compare-item-name">
-                                            <Link to={`/products/${product.id}`}>{product.name}</Link>
+                                            <Link to={`/products/${product.id}`} title={product.name}>
+                                                {product.name}
+                                            </Link>
                                         </h3>
-                                        <div className="compare-item-price">
-                                            {product.price.toLocaleString("vi-VN")} đ
-                                        </div>
-                                        {product.originalPrice > product.price && (
-                                            <div className="compare-item-old-price">
-                                                {product.originalPrice.toLocaleString("vi-VN")} đ
+                                        <div className="compare-price-group">
+                                            <div className="compare-item-price">
+                                                {product.price.toLocaleString("vi-VN")} đ
                                             </div>
-                                        )}
+                                            <div
+                                                className={`compare-item-old-price ${
+                                                    product.originalPrice > product.price
+                                                        ? ""
+                                                        : "compare-item-old-price--empty"
+                                                }`}
+                                                aria-hidden={product.originalPrice <= product.price}
+                                            >
+                                                {product.originalPrice > product.price
+                                                    ? `${product.originalPrice.toLocaleString("vi-VN")} đ`
+                                                    : "\u00A0"}
+                                            </div>
+                                        </div>
                                         <button
                                             type="button"
                                             className="compare-cart-btn"
