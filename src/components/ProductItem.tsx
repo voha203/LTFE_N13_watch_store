@@ -1,27 +1,58 @@
-import {Link} from "react-router-dom";
-import type {Product} from "../types/Product";
-import {useRequireAuth} from "../hooks/useRequireAuth";
-import { useAppDispatch } from "../store/hooks";
+import { Link } from "react-router-dom";
+import { useDispatch, useSelector } from "react-redux";
+import { toggleCompare, selectIsInCompare, selectCompareItems } from "../store/slice/CompareSlice";
+import { useRequireAuth } from "../hooks/useRequireAuth";
+import {useAppDispatch, useAppSelector} from "../store/hooks";
 import { addToCart } from "../store/slice/CartSlice";
+import { selectIsInWishlist, toggleWishlist } from "../store/slice/WishlistSlice";
+import type { AppDispatch } from "../store/Store";
+import type { Product } from "../types/Product";
+
 interface ProductItemProps {
     product: Product;
 }
 
-export default function ProductItem({product}: ProductItemProps) {
-    // vo them
+export default function ProductItem({ product }: ProductItemProps) {
+    const dispatch = useDispatch<AppDispatch>();
+    const appDispatch = useAppDispatch();
     const requireAuth = useRequireAuth();
-    const dispatch = useAppDispatch();
+    const isInCompare = useSelector(selectIsInCompare(product.id));
+    const compareItems = useSelector(selectCompareItems);
+    const isInWishlist = useAppSelector(selectIsInWishlist(product.id));
 
-    function handleAddToCart() {
+    const handleCompare = (e: React.MouseEvent) => {
+        e.preventDefault();
+        e.stopPropagation();
+        if (!isInCompare && compareItems.length >= 3) {
+            alert("Chỉ được so sánh tối đa 3 sản phẩm. Vui lòng vào trang So sánh để xóa bớt sản phẩm.");
+            return;
+        }
+        dispatch(toggleCompare(product));
+    };
+
+    const handleToggleWishlist = () => {
+        appDispatch(toggleWishlist(product));
+    };
+
+    const handleAddToCart = () => {
         if (!requireAuth()) return;
-
-        dispatch(addToCart(product));
+        appDispatch(addToCart(product));
         alert("Đã thêm sản phẩm vào giỏ hàng!");
-    }
+    };
 
-    // vo them
     return (
         <div className="product-card">
+            <button
+                type="button"
+                className={`product-wishlist-btn ${isInWishlist ? "product-wishlist-btn--active" : ""}`}
+                onClick={handleToggleWishlist}
+                title={isInWishlist ? "Bỏ khỏi yêu thích" : "Thêm vào yêu thích"}
+                aria-label={isInWishlist ? "Bỏ khỏi yêu thích" : "Thêm vào yêu thích"}
+                aria-pressed={isInWishlist}
+            >
+                {isInWishlist ? "❤️" : "🤍"}
+            </button>
+
             <Link to={`/products/${product.id}`} className="product-image-link">
                 <img
                     src={product.image}
@@ -31,9 +62,22 @@ export default function ProductItem({product}: ProductItemProps) {
             </Link>
 
             <div className="product-card-body">
-                <span className="product-brand">{product.brand}</span>
+                <div className="product-card-top">
+                    <span className="product-brand">{product.brand}</span>
+                    <button
+                        type="button"
+                        className={`product-compare-btn ${isInCompare ? "product-compare-btn--active" : ""}`}
+                        onClick={handleCompare}
+                        title={isInCompare ? "Bỏ so sánh" : "Thêm vào so sánh (tối đa 3)"}
+                        aria-label="So sánh sản phẩm"
+                    >
+                        ⚖️ {isInCompare ? "Đang so sánh" : "So sánh"}
+                    </button>
+                </div>
 
-                <h3 className="product-name">{product.name}</h3>
+                <h3 className="product-name">
+                    <Link to={`/products/${product.id}`}>{product.name}</Link>
+                </h3>
 
                 <p className="product-description">{product.description}</p>
 
@@ -50,13 +94,18 @@ export default function ProductItem({product}: ProductItemProps) {
                     {product.originalPrice.toLocaleString("vi-VN")} đ
                 </div>
 
-                <Link to={`/products/${product.id}`} className="product-button">
-                    Xem sản phẩm
-                </Link>
-
-                <button type="button" className="product-button" onClick={handleAddToCart}>
-                    Thêm vào giỏ hàng
-                </button>
+                <div className="product-card-actions">
+                    <Link to={`/products/${product.id}`} className="product-button">
+                        Xem chi tiết
+                    </Link>
+                    <button
+                        type="button"
+                        className="product-button"
+                        onClick={handleAddToCart}
+                    >
+                        Thêm vào giỏ
+                    </button>
+                </div>
             </div>
         </div>
     );
