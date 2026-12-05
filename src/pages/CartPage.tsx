@@ -9,7 +9,8 @@ import {
     selectCartTotal,
 } from '../store/slice/CartSlice'
 import '../styles/cart.css'
-
+import Couponnhapma from '../components/Couponnhapma'
+import { selectDiscount, selectFinalTotal } from '../store/slice/CouponSlice'
 const formatPrice = (value: number) => value.toLocaleString('vi-VN') + 'đ'
 
 export default function CartPage() {
@@ -17,7 +18,8 @@ export default function CartPage() {
     const items = useAppSelector(selectCartItems)
     const count = useAppSelector(selectCartCount)
     const total = useAppSelector(selectCartTotal)
-
+    const discount = useAppSelector(selectDiscount)
+    const finalTotal = useAppSelector(selectFinalTotal)
     if (items.length === 0) {
         return (
             <div className="cart-page cart-empty">
@@ -89,9 +91,19 @@ export default function CartPage() {
                         <span>Tạm tính ({count} sản phẩm)</span>
                         <span>{formatPrice(total)}</span>
                     </div>
+
+                    <Couponnhapma/>
+
+                    {discount > 0 && (
+                        <div className="cart-summary-row cart-summary-discount">
+                            <span>Giảm giá</span>
+                            <span>−{formatPrice(discount)}</span>
+                        </div>
+                    )}
+
                     <div className="cart-summary-row cart-summary-total">
                         <span>Tổng cộng</span>
-                        <span>{formatPrice(total)}</span>
+                        <span>{formatPrice(finalTotal)}</span>
                     </div>
 
                     <Link to="/checkout" className="cart-btn cart-btn-primary">

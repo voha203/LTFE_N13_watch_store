@@ -7,6 +7,7 @@ import authReducer from "./slice/AuthSlice";
 import orderReducer from "./slice/OrderSlice";
 import compareReducer from "./slice/CompareSlice";
 import wishlistReducer from "./slice/WishlistSlice";
+import couponReducer from "./slice/CouponSlice";
 
 import { saveToStorage } from "../utils/storage";
 
@@ -18,6 +19,8 @@ export const store = configureStore({
         orders: orderReducer,
         compare: compareReducer,
         wishlist: wishlistReducer,
+        coupon: couponReducer,
+
     },
 });
 
