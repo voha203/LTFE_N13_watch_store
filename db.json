@@ -1,0 +1,12 @@
+{
+  "products": [],
+  "users": [
+    {
+      "id": 1,
+      "fullName": "Demo",
+      "email": "demo@watchstore.com",
+      "password": "123456"
+    }
+  ],
+  "orders": []
+}
