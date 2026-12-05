@@ -1,7 +1,8 @@
 import type { Product } from "../types/Product";
+import { API_URL } from "../utils/api";
 
 export async function getProducts(
-    url = `${import.meta.env?.BASE_URL ?? "/"}data/products.json`
+    url = `${API_URL}/products`
 ): Promise<Product[]> {
     const response = await fetch(url);
 

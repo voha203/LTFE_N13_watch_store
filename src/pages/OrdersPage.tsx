@@ -1,15 +1,48 @@
+import { useEffect } from 'react'
 import { Link } from 'react-router-dom'
-import { useAppSelector } from '../store/hooks'
+import { useAppDispatch, useAppSelector } from '../store/hooks'
 import { selectUser } from '../store/slice/AuthSlice'
-import { selectOrders } from '../store/slice/OrderSlice'
+import {
+    fetchOrders,
+    selectOrders,
+    selectOrdersError,
+    selectOrdersStatus,
+} from '../store/slice/OrderSlice'
 import '../styles/orders.css'
 
 const formatPrice = (value: number) => value.toLocaleString('vi-VN') + 'đ'
 
 export default function OrdersPage() {
+    const dispatch = useAppDispatch()
     const user = useAppSelector(selectUser)
     const allOrders = useAppSelector(selectOrders)
-    const orders = allOrders.filter((o) => o.userId === user?.id)
+    const status = useAppSelector(selectOrdersStatus)
+    const error = useAppSelector(selectOrdersError)
+    const userId = user?.id
+
+    useEffect(() => {
+        if (userId !== undefined) dispatch(fetchOrders(userId))
+    }, [dispatch, userId])
+
+    const orders = allOrders.filter((o) => o.userId === userId)
+
+    if (status === 'loading' && orders.length === 0) {
+        return (
+            <div className="orders-page orders-empty">
+                <h1>Đơn hàng của tôi</h1>
+                <p>Đang tải đơn hàng...</p>
+            </div>
+        )
+    }
+
+    if (status === 'failed') {
+        return (
+            <div className="orders-page orders-empty">
+                <h1>Đơn hàng của tôi</h1>
+                <p>{error}</p>
+            </div>
+        )
+    }
 
     if (orders.length === 0) {
         return (
@@ -40,9 +73,9 @@ export default function OrdersPage() {
                     <ul className="order-items">
                         {order.items.map((item) => (
                             <li key={item.id}>
-                <span>
-                  {item.name} × {item.quantity}
-                </span>
+                                <span>
+                                    {item.name} × {item.quantity}
+                                </span>
                                 <span>{formatPrice(item.price * item.quantity)}</span>
                             </li>
                         ))}

@@ -22,10 +22,7 @@ export const store = configureStore({
 });
 
 store.subscribe(() => {
-    const state = store.getState();
-
-    saveToStorage("cart", state.cart.items);
-    saveToStorage("orders", state.orders.orders);
+        saveToStorage('cart', store.getState().cart.items)
 });
 
 export type RootState = ReturnType<typeof store.getState>;
