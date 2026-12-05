@@ -68,10 +68,10 @@ export default function CheckoutPage() {
             ).unwrap()
             dispatch(clearCart())
             navigate('/orders', { replace: true })
-        } catch {
-            setServerError('Đặt hàng thất bại, vui lòng thử lại')
-            setSubmitting(false)
-        }
+        } catch (err) {
+        setServerError(typeof err === 'string' ? err : 'Đặt hàng thất bại, vui lòng thử lại')
+        setSubmitting(false)
+    }
     }
 
     if (items.length === 0) {
