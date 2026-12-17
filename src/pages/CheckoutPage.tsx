@@ -11,7 +11,7 @@ import { selectUser } from '../store/slice/AuthSlice'
 import { createOrder } from '../store/slice/OrderSlice'
 import type { PaymentMethod } from '../types/Order'
 import '../styles/checkout.css'
-
+import { selectCoupon, selectDiscount, selectFinalTotal } from '../store/slice/CouponSlice'
 type FormErrors = {
     fullName?: string
     phone?: string
@@ -35,7 +35,9 @@ export default function CheckoutPage() {
     const [errors, setErrors] = useState<FormErrors>({})
     const [submitting, setSubmitting] = useState(false)
     const [serverError, setServerError] = useState('')
-
+    const coupon = useAppSelector(selectCoupon)
+    const discount = useAppSelector(selectDiscount)
+    const finalTotal = useAppSelector(selectFinalTotal)
     function validate(): FormErrors {
         const newErrors: FormErrors = {}
         if (!fullName.trim()) newErrors.fullName = 'Vui lòng nhập họ tên'
@@ -64,6 +66,7 @@ export default function CheckoutPage() {
                     items,
                     shipping: { fullName, phone, address },
                     paymentMethod,
+                    discount,
                 })
             ).unwrap()
             dispatch(clearCart())
@@ -168,9 +171,19 @@ export default function CheckoutPage() {
                             </li>
                         ))}
                     </ul>
+                    <div className="checkout-row">
+                        <span>Tạm tính</span>
+                        <span>{formatPrice(total)}</span>
+                    </div>
+                    {discount > 0 && coupon && (
+                        <div className="checkout-row checkout-discount">
+                            <span>Giảm giá ({coupon.code})</span>
+                            <span>−{formatPrice(discount)}</span>
+                        </div>
+                    )}
                     <div className="checkout-total">
                         <span>Tổng cộng</span>
-                        <span>{formatPrice(total)}</span>
+                        <span>{formatPrice(finalTotal)}</span>
                     </div>
                 </aside>
             </div>
