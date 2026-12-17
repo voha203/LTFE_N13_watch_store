@@ -64,8 +64,6 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "Khả năng chống nước ở độ sâu 100 mét",
       "strap": "Dây đeo thép không gỉ, khóa gập 3 với 1 lần nhấn",
-
-
       "colors": [
         "Đen Xanh"
       ],
@@ -892,7 +890,9 @@
       "caseMaterial": "Carbon / Nhựa",
       "waterResistance": "200 m",
       "strap": "Nhựa",
-      "colors": ["Đen"],
+      "colors": [
+        "Đen"
+      ],
       "stock": 18,
       "rating": 4.5,
       "sold": 5,
@@ -912,7 +912,9 @@
       "caseMaterial": "Carbon / Nhựa",
       "waterResistance": "200 m",
       "strap": "Nhựa",
-      "colors": ["Rằn Ri Quân Đội"],
+      "colors": [
+        "Rằn Ri Quân Đội"
+      ],
       "stock": 27,
       "rating": 4.5,
       "sold": 19,
@@ -932,7 +934,9 @@
       "caseMaterial": "Carbon / Nhựa",
       "waterResistance": "200 m",
       "strap": "Nhựa",
-      "colors": ["Đen"],
+      "colors": [
+        "Đen"
+      ],
       "stock": 19,
       "rating": 4.5,
       "sold": 5,
@@ -952,7 +956,9 @@
       "caseMaterial": "Carbon / Nhựa",
       "waterResistance": "200 m",
       "strap": "Nhựa",
-      "colors": ["Xanh"],
+      "colors": [
+        "Xanh"
+      ],
       "stock": 19,
       "rating": 4.5,
       "sold": 2,
@@ -972,7 +978,9 @@
       "caseMaterial": "Nhựa",
       "waterResistance": "200m",
       "strap": "Nhựa",
-      "colors": ["Bạc"],
+      "colors": [
+        "Bạc"
+      ],
       "stock": 2,
       "rating": 4.5,
       "sold": 1,
@@ -992,7 +1000,9 @@
       "caseMaterial": "Cacbon / Nhựa",
       "waterResistance": "200m",
       "strap": "Nhựa",
-      "colors": ["Xanh"],
+      "colors": [
+        "Xanh"
+      ],
       "stock": 56,
       "rating": 4.5,
       "sold": 34,
@@ -1017,7 +1027,9 @@
       "caseMaterial": "Nhựa / Nhựa sinh học",
       "waterResistance": "200m",
       "strap": "Nhựa",
-      "colors": ["Xám"],
+      "colors": [
+        "Xám"
+      ],
       "stock": 20,
       "rating": 4.5,
       "sold": 0,
@@ -1037,7 +1049,9 @@
       "caseMaterial": "Nhựa",
       "waterResistance": "200m",
       "strap": "Nhựa",
-      "colors": ["Đen"],
+      "colors": [
+        "Đen"
+      ],
       "stock": 17,
       "rating": 4.5,
       "sold": 51,
@@ -1057,7 +1071,9 @@
       "caseMaterial": "Nhựa",
       "waterResistance": "200m",
       "strap": "Nhựa",
-      "colors": ["Đen"],
+      "colors": [
+        "Đen"
+      ],
       "stock": 12,
       "rating": 4.5,
       "sold": 5,
@@ -1067,7 +1083,6 @@
       "images": [
         "https://www.casio.com/content/dam/casio/product-info/locales/vn/vi/timepiece/product/watch/G/GA/GA7/GA-710GB-1A/assets/GA-710GB-1A_Seq3.jpg.transform/main-visual-pc/image.jpg",
         "https://www.casio.com/content/dam/casio/product-info/locales/vn/vi/timepiece/product/watch/G/GA/GA7/GA-710GB-1A/assets/GA-710GB-1A_Seq6.jpg.transform/main-visual-pc/image.jpg"
-
       ]
     },
     {
@@ -1106,7 +1121,11 @@
       "caseMaterial": "Nhựa / Nhựa sinh học",
       "waterResistance": "200m",
       "strap": "Dây đeo bằng nhựa resin sinh học",
-      "colors": ["Trắng", "Đen", "Cam"],
+      "colors": [
+        "Trắng",
+        "Đen",
+        "Cam"
+      ],
       "stock": 29,
       "rating": 4.5,
       "sold": 25,
@@ -1131,7 +1150,9 @@
       "caseMaterial": "Nhựa",
       "waterResistance": "200m",
       "strap": "Nhựa",
-      "colors": ["Đen"],
+      "colors": [
+        "Đen"
+      ],
       "stock": 31,
       "rating": 4.5,
       "sold": 42,
@@ -1156,7 +1177,9 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "5 ATM - Đi mưa, tắm",
       "strap": "Hợp kim",
-      "colors": ["Bạc Đen"],
+      "colors": [
+        "Bạc Đen"
+      ],
       "stock": 5,
       "rating": 4.5,
       "sold": 9,
@@ -1181,7 +1204,9 @@
       "caseMaterial": "Thép không gỉ - mạ ion đen",
       "waterResistance": "10 ATM - Tắm, bơi",
       "strap": "Thép không gỉ - mạ ion đen",
-      "colors": ["Đen"],
+      "colors": [
+        "Đen"
+      ],
       "stock": 4,
       "rating": 4.5,
       "sold": 7,
@@ -1205,7 +1230,9 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "10 ATM - Tắm, bơi",
       "strap": "Thép không gỉ",
-      "colors": ["Bạc Đen"],
+      "colors": [
+        "Bạc Đen"
+      ],
       "stock": 23,
       "rating": 4.5,
       "sold": 2,
@@ -1229,7 +1256,9 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "10 ATM - Tắm, bơi",
       "strap": "Thép không gỉ",
-      "colors": ["Bạc"],
+      "colors": [
+        "Bạc"
+      ],
       "stock": 12,
       "rating": 4.5,
       "sold": 4,
@@ -1253,7 +1282,9 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "5 ATM - Đi mưa, tắm ",
       "strap": "Thép không gỉ",
-      "colors": ["Bạc"],
+      "colors": [
+        "Bạc"
+      ],
       "stock": 9,
       "rating": 4.5,
       "sold": 1,
@@ -1277,7 +1308,9 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "10 ATM - Tắm, bơi",
       "strap": "Thép không gỉ",
-      "colors": ["Bạc Xanh"],
+      "colors": [
+        "Bạc Xanh"
+      ],
       "stock": 2,
       "rating": 4.5,
       "sold": 0,
@@ -1301,7 +1334,9 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "5 ATM - Đi mưa, tắm",
       "strap": "Thép không gỉ 316L",
-      "colors": ["Bạc"],
+      "colors": [
+        "Bạc"
+      ],
       "stock": 9,
       "rating": 4.5,
       "sold": 3,
@@ -1325,14 +1360,16 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "5 ATM - Đi mưa, tắm",
       "strap": "Hợp kim",
-      "colors": ["Bạc"],
+      "colors": [
+        "Bạc"
+      ],
       "stock": 28,
       "rating": 4.5,
       "sold": 17,
       "featured": false,
       "description": "Đồng hồ Citizen NH8350-59B, đường kính mặt 40 mm, bộ máy cơ tự động, kính khoáng. Giá tham khảo tại Điện Máy Xanh / Thế Giới Di Động.",
       "image": "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/200937/citizen-nh8350-59b-trang-0-1-org.jpg",
-      "images":[
+      "images": [
         "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/200937/citizen-nh8350-59b-trang-2-org.jpg",
         "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/200937/citizen-nh8350-59b-trang-4-org.jpg",
         "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/200937/citizen-nh8350-59b-trang-10-org.jpg"
@@ -1350,7 +1387,9 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "10 ATM - Tắm, bơi",
       "strap": "Thép không gỉ",
-      "colors": ["Bạc Xanh"],
+      "colors": [
+        "Bạc Xanh"
+      ],
       "stock": 29,
       "rating": 4.5,
       "sold": 18,
@@ -1374,7 +1413,9 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "5 ATM - Đi mưa, tắm",
       "strap": "Thép không gỉ 316L",
-      "colors": ["Bạc Vàng"],
+      "colors": [
+        "Bạc Vàng"
+      ],
       "stock": 31,
       "rating": 4.5,
       "sold": 24,
@@ -1398,7 +1439,9 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "5 ATM - Đi mưa, tắm",
       "strap": "Da tổng hợp",
-      "colors": ["Đen"],
+      "colors": [
+        "Đen"
+      ],
       "stock": 21,
       "rating": 4.5,
       "sold": 16,
@@ -1422,7 +1465,9 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "5 ATM - Đi mưa, tắm",
       "strap": "Hợp kim",
-      "colors": ["Bạc"],
+      "colors": [
+        "Bạc"
+      ],
       "stock": 19,
       "rating": 4.5,
       "sold": 3,
@@ -1446,15 +1491,19 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "5 ATM - Đi mưa, tắm",
       "strap": "Da tổng hợp",
-      "colors": ["Xanh Dương"],
+      "colors": [
+        "Xanh Dương"
+      ],
       "stock": 20,
       "rating": 4.5,
       "sold": 5,
       "featured": false,
       "description": "Đồng hồ Citizen AK5000-03A, đường kính mặt 41 mm, bộ máy quartz (pin), kính khoáng. Giá tham khảo tại Điện Máy Xanh / Thế Giới Di Động.",
       "image": "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/278345/citizen-ak5000-03a-nam-1.jpg",
-      "images": ["https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/278345/citizen-ak5000-03a-nam-2.jpg",
-        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/278345/citizen-ak5000-03a-nam-3.jpg"]
+      "images": [
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/278345/citizen-ak5000-03a-nam-2.jpg",
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/278345/citizen-ak5000-03a-nam-3.jpg"
+      ]
     },
     {
       "id": 65,
@@ -1468,7 +1517,9 @@
       "caseMaterial": "Thép không gỉ 316L",
       "waterResistance": "5 ATM - Đi mưa, tắm",
       "strap": "Thép không gỉ 316L",
-      "colors": ["Bạc Cam"],
+      "colors": [
+        "Bạc Cam"
+      ],
       "stock": 4,
       "rating": 4.5,
       "sold": 1,
@@ -1493,7 +1544,9 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "10 ATM - Tắm, bơi",
       "strap": "Thép không gỉ",
-      "colors": ["Bạc Vàng"],
+      "colors": [
+        "Bạc Vàng"
+      ],
       "stock": 5,
       "rating": 4.5,
       "sold": 4,
@@ -1517,7 +1570,9 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "10 ATM - Tắm, bơi",
       "strap": "Da tổng hợp",
-      "colors": ["Đen Trắng"],
+      "colors": [
+        "Đen Trắng"
+      ],
       "stock": 8,
       "rating": 4.5,
       "sold": 2,
@@ -1541,15 +1596,19 @@
       "caseMaterial": "Thép không gỉ 316L - mạ PVD",
       "waterResistance": "10 ATM - Tắm, bơi",
       "strap": "Thép không gỉ 316L",
-      "colors": ["Bạc"],
+      "colors": [
+        "Bạc"
+      ],
       "stock": 19,
       "rating": 4.5,
       "sold": 2,
       "featured": false,
       "description": "Đồng hồ Citizen AN3680-50A, đường kính mặt 44 mm, bộ máy quartz (pin), kính khoáng. Giá tham khảo tại Điện Máy Xanh / Thế Giới Di Động.",
       "image": "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/311239/citizen-an3680-50a-nam-1.jpg",
-      "images": ["https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/311239/citizen-an3680-50a-nam-2.jpg",
-        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/311239/citizen-an3680-50a-nam-5.jpg"]
+      "images": [
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/311239/citizen-an3680-50a-nam-2.jpg",
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/311239/citizen-an3680-50a-nam-5.jpg"
+      ]
     },
     {
       "id": 69,
@@ -1563,7 +1622,9 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "5 ATM - Đi mưa, tắm",
       "strap": "Thép không gỉ",
-      "colors": ["Bạc"],
+      "colors": [
+        "Bạc"
+      ],
       "stock": 8,
       "rating": 4.5,
       "sold": 2,
@@ -1587,7 +1648,9 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "10 ATM - Tắm, bơi",
       "strap": "Da tổng hợp",
-      "colors": ["Đen"],
+      "colors": [
+        "Đen"
+      ],
       "stock": 8,
       "rating": 4.5,
       "sold": 2,
@@ -1612,15 +1675,19 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "10 ATM - Tắm, bơi",
       "strap": "Thép không gỉ",
-      "colors": ["Bạc Đen"],
+      "colors": [
+        "Bạc Đen"
+      ],
       "stock": 19,
       "rating": 4.5,
       "sold": 6,
       "featured": false,
       "description": "Đồng hồ Citizen NH8388-81E, đường kính mặt 48 mm, bộ máy cơ tự động. Giá tham khảo tại Điện Máy Xanh / Thế Giới Di Động.",
       "image": "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/329999/citizen-nh8388-81e-nam-1-638629596939020837.jpg",
-      "images": ["https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/329999/citizen-nh8388-81e-nam-2-638629596945759068.jpg",
-        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/329999/citizen-nh8388-81e-nam-3-638629596951762861.jpg"]
+      "images": [
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/329999/citizen-nh8388-81e-nam-2-638629596945759068.jpg",
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/329999/citizen-nh8388-81e-nam-3-638629596951762861.jpg"
+      ]
     },
     {
       "id": 72,
@@ -1634,14 +1701,17 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "10 ATM - Tắm, bơi",
       "strap": "Thép không gỉ",
-      "colors": ["Xanh Lá"],
+      "colors": [
+        "Xanh Lá"
+      ],
       "stock": 1,
       "rating": 4.5,
       "sold": 0,
       "featured": false,
       "description": "Đồng hồ Citizen AN3689-55X, đường kính mặt 44 mm, bộ máy quartz (pin), kính khoáng. Giá tham khảo tại Điện Máy Xanh / Thế Giới Di Động.",
       "image": "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340790/citizen-an3689-55x-nam-1-638900952856154677.jpg",
-      "images": ["https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340790/citizen-an3689-55x-nam-2-638900952861907182.jpg",
+      "images": [
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340790/citizen-an3689-55x-nam-2-638900952861907182.jpg",
         "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340790/citizen-an3689-55x-nam-4-638900952873992566.jpg",
         "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340790/citizen-an3689-55x-nam-5-638900952880183059.jpg"
       ]
@@ -1658,16 +1728,20 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "10 ATM - Tắm, bơi",
       "strap": "Thép không gỉ",
-      "colors": ["Bạc"],
+      "colors": [
+        "Bạc"
+      ],
       "stock": 21,
       "rating": 4.5,
       "sold": 18,
       "featured": false,
       "description": "Đồng hồ Citizen AN3690-56A, đường kính mặt 44 mm, bộ máy quartz (pin), kính khoáng. Giá tham khảo tại Điện Máy Xanh / Thế Giới Di Động.",
       "image": "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340791/citizen-an3690-56a-nam-1-638900954097667498.jpg",
-      "images": ["https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340791/citizen-an3690-56a-nam-2-638900954103326418.jpg",
+      "images": [
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340791/citizen-an3690-56a-nam-2-638900954103326418.jpg",
         "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340791/citizen-an3690-56a-nam-6-638900954137565699.jpg",
-        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340791/citizen-an3690-56a-nam-7-638900954144175289.jpg"]
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340791/citizen-an3690-56a-nam-7-638900954144175289.jpg"
+      ]
     },
     {
       "id": 74,
@@ -1681,15 +1755,19 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "5 ATM - Đi mưa, tắm",
       "strap": "Hợp kim",
-      "colors": ["Bạc Xanh"],
+      "colors": [
+        "Bạc Xanh"
+      ],
       "stock": 3,
       "rating": 4.5,
       "sold": 5,
       "featured": false,
       "description": "Đồng hồ Citizen BI5006-81L, đường kính mặt 39 mm, bộ máy quartz (pin), kính khoáng. Giá tham khảo tại Điện Máy Xanh / Thế Giới Di Động.",
       "image": "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/201740/dong-ho-nam-citizen-bi5006-81l-xanh-3-org.jpg",
-      "images": ["https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/201740/dong-ho-nam-citizen-bi5006-81l-xanh-1-1-org.jpg",
-        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/201740/dong-ho-nam-citizen-bi5006-81l-xanh-2-1-org.jpg"]
+      "images": [
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/201740/dong-ho-nam-citizen-bi5006-81l-xanh-1-1-org.jpg",
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/201740/dong-ho-nam-citizen-bi5006-81l-xanh-2-1-org.jpg"
+      ]
     },
     {
       "id": 75,
@@ -1703,15 +1781,19 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "5 ATM - Đi mưa, tắm",
       "strap": "Hợp kim",
-      "colors": ["Đen Xanh"],
+      "colors": [
+        "Đen Xanh"
+      ],
       "stock": 7,
       "rating": 4.5,
       "sold": 3,
       "featured": false,
       "description": "Đồng hồ Citizen NH8365-86M, đường kính mặt 41 mm, bộ máy cơ tự động, kính khoáng. Giá tham khảo tại Điện Máy Xanh / Thế Giới Di Động.",
       "image": "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/201599/dong-ho-automatic-nam-day-kim-loai-citizen-nh8365-1-1-org.jpg",
-      "images": ["https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/201599/dong-ho-automatic-nam-day-kim-loai-citizen-nh8365-2-1-org.jpg",
-        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/201599/dong-ho-automatic-nam-day-kim-loai-citizen-nh8365-14-org.jpg"]
+      "images": [
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/201599/dong-ho-automatic-nam-day-kim-loai-citizen-nh8365-2-1-org.jpg",
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/201599/dong-ho-automatic-nam-day-kim-loai-citizen-nh8365-14-org.jpg"
+      ]
     },
     {
       "id": 76,
@@ -1725,15 +1807,19 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "5 ATM - Đi mưa, tắm",
       "strap": "Hợp kim",
-      "colors": ["Vàng Đen"],
+      "colors": [
+        "Vàng Đen"
+      ],
       "stock": 1,
       "rating": 4.5,
       "sold": 2,
       "featured": false,
       "description": "Đồng hồ Citizen EQ9062-58E, đường kính mặt 34.1 mm, bộ máy quartz (pin). Giá tham khảo tại Điện Máy Xanh / Thế Giới Di Động.",
       "image": "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/202717/citizen-eq9062-58e-nu-1-638960394525878162.jpg",
-      "images": ["https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/202717/citizen-eq9062-58e-nu-2-638960394538203944.jpg",
-        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/202717/citizen-eq9062-58e-nu-3-638960394549066296.jpg"]
+      "images": [
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/202717/citizen-eq9062-58e-nu-2-638960394538203944.jpg",
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/202717/citizen-eq9062-58e-nu-3-638960394549066296.jpg"
+      ]
     },
     {
       "id": 77,
@@ -1747,15 +1833,19 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "5 ATM - Đi mưa, tắm",
       "strap": "Da tổng hợp",
-      "colors": ["Nâu Đen"],
+      "colors": [
+        "Nâu Đen"
+      ],
       "stock": 11,
       "rating": 4.5,
       "sold": 5,
       "featured": false,
       "description": "Đồng hồ Citizen EM1163-09X, đường kính mặt 32 mm, bộ máy eco-drive (năng lượng ánh sáng), kính Sapphire. Giá tham khảo tại Điện Máy Xanh / Thế Giới Di Động.",
       "image": "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/335339/citizen-em1163-09x-nu-1-638768681881277149.jpg",
-      "images": ["https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/335339/citizen-em1163-09x-nu-2-638768681888046031.jpg",
-        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/335339/citizen-em1163-09x-nu-3-638768681894981205.jpg"]
+      "images": [
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/335339/citizen-em1163-09x-nu-2-638768681888046031.jpg",
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/335339/citizen-em1163-09x-nu-3-638768681894981205.jpg"
+      ]
     },
     {
       "id": 78,
@@ -1769,16 +1859,20 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "5 ATM - Đi mưa, tắm",
       "strap": "Da tổng hợp",
-      "colors": ["Nâu Đen"],
+      "colors": [
+        "Nâu Đen"
+      ],
       "stock": 9,
       "rating": 4.5,
       "sold": 10,
       "featured": false,
       "description": "Đồng hồ Citizen NJ0100-03H, đường kính mặt 42 mm, bộ máy cơ tự động. Giá tham khảo tại Điện Máy Xanh / Thế Giới Di Động.",
       "image": "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340892/citizen-nj0100-03h-nam-1-638901839074264986.jpg",
-      "images": ["https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340892/citizen-nj0100-03h-nam-2-638901839081570864.jpg",
+      "images": [
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340892/citizen-nj0100-03h-nam-2-638901839081570864.jpg",
         "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340892/citizen-nj0100-03h-nam-3-638901839093030006.png",
-        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340892/citizen-nj0100-03h-nam-4-638901839106791652.png"]
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340892/citizen-nj0100-03h-nam-4-638901839106791652.png"
+      ]
     },
     {
       "id": 79,
@@ -1792,15 +1886,19 @@
       "caseMaterial": "Super Titanium",
       "waterResistance": "10 ATM - Tắm, bơi",
       "strap": "Da tổng hợp",
-      "colors": ["Nâu Đen"],
+      "colors": [
+        "Nâu Đen"
+      ],
       "stock": 1,
       "rating": 4.5,
       "sold": 4,
       "featured": false,
       "description": "Đồng hồ Citizen BL5551-06L, đường kính mặt 43 mm, bộ máy eco-drive (năng lượng ánh sáng), kính khoáng. Giá tham khảo tại Điện Máy Xanh / Thế Giới Di Động.",
       "image": "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/341200/citizen-bl5551-06l-nam-1-638898292289639062.jpg",
-      "images": ["https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/341200/citizen-bl5551-06l-nam-3-638898292296285853.jpg",
-        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/341200/citizen-bl5551-06l-nam-4-638898292305843727.jpg"]
+      "images": [
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/341200/citizen-bl5551-06l-nam-3-638898292296285853.jpg",
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/341200/citizen-bl5551-06l-nam-4-638898292305843727.jpg"
+      ]
     },
     {
       "id": 80,
@@ -1814,17 +1912,21 @@
       "caseMaterial": "Titanium",
       "waterResistance": "10 ATM",
       "strap": "Titanium",
-      "colors": ["Bạc Xanh"],
+      "colors": [
+        "Bạc Xanh"
+      ],
       "stock": 18,
       "rating": 4.5,
       "sold": 7,
       "featured": false,
       "description": "Đồng hồ Citizen NJ0180-80L, đường kính mặt 41 mm, bộ máy cơ tự động, kính Sapphire. Giá tham khảo tại Điện Máy Xanh / Thế Giới Di Động.",
       "image": "https://image.donghohaitrieu.com/wp-content/uploads/2025/04/3-citizen-zenshin-nj0180-80l.jpg",
-      "images": ["https://image.donghohaitrieu.com/wp-content/uploads/2025/04/4-citizen-zenshin-nj0180-80l-1.jpg",
+      "images": [
+        "https://image.donghohaitrieu.com/wp-content/uploads/2025/04/4-citizen-zenshin-nj0180-80l-1.jpg",
         "https://image.donghohaitrieu.com/wp-content/uploads/2025/04/2-citizen-zenshin-nj0180-80l-1.jpg",
         "https://image.donghohaitrieu.com/wp-content/uploads/2025/04/1-citizen-zenshin-nj0180-80l-1.jpg",
-        "https://image.donghohaitrieu.com/wp-content/uploads/2025/04/4-citizen-zenshin-nj0180-80l.jpg"]
+        "https://image.donghohaitrieu.com/wp-content/uploads/2025/04/4-citizen-zenshin-nj0180-80l.jpg"
+      ]
     },
     {
       "id": 81,
@@ -1838,7 +1940,9 @@
       "caseMaterial": "Titanium",
       "waterResistance": "100m",
       "strap": "Titanium",
-      "colors": ["Bạc Xanh"],
+      "colors": [
+        "Bạc Xanh"
+      ],
       "stock": 8,
       "rating": 4.5,
       "sold": 15,
@@ -1858,15 +1962,19 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "10 ATM - Tắm, bơi",
       "strap": "Thép không gỉ",
-      "colors": ["Bạc Đen"],
+      "colors": [
+        "Bạc Đen"
+      ],
       "stock": 55,
       "rating": 4.5,
       "sold": 19,
       "featured": false,
       "description": "Đồng hồ Citizen NH8400-87E, đường kính mặt 42 mm, bộ máy cơ tự động, kính khoáng. Giá tham khảo tại Điện Máy Xanh / Thế Giới Di Động.",
       "image": "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340856/citizen-nh8400-87e-nam-1-638901749866557427.jpg",
-      "images": ["https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340856/citizen-nh8400-87e-nam-2-638901749872903676.jpg",
-        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340856/citizen-nh8400-87e-nam-3-638901749879275975.jpg"]
+      "images": [
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340856/citizen-nh8400-87e-nam-2-638901749872903676.jpg",
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340856/citizen-nh8400-87e-nam-3-638901749879275975.jpg"
+      ]
     },
     {
       "id": 83,
@@ -1880,15 +1988,19 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "5 ATM - Đi mưa, tắm",
       "strap": "Thép không gỉ",
-      "colors": ["Bạc Đen"],
+      "colors": [
+        "Bạc Đen"
+      ],
       "stock": 20,
       "rating": 4.5,
       "sold": 5,
       "featured": false,
       "description": "Đồng hồ Citizen NJ0100-71E, đường kính mặt 42 mm, bộ máy cơ tự động, kính khoáng. Giá tham khảo tại Điện Máy Xanh / Thế Giới Di Động.",
       "image": "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340858/citizen-nj0100-71e-nam-1-638901780106123695.jpg",
-      "images": ["https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340858/citizen-nj0100-71e-nam-2-638901780112459907.jpg",
-        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340858/citizen-nj0100-71e-nam-3-638901780120471531.jpg"]
+      "images": [
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340858/citizen-nj0100-71e-nam-2-638901780112459907.jpg",
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340858/citizen-nj0100-71e-nam-3-638901780120471531.jpg"
+      ]
     },
     {
       "id": 84,
@@ -1902,15 +2014,19 @@
       "caseMaterial": "",
       "waterResistance": "",
       "strap": "",
-      "colors": ["Vàng"],
+      "colors": [
+        "Vàng"
+      ],
       "stock": 20,
       "rating": 4.5,
       "sold": 19,
       "featured": false,
       "description": "Đồng hồ Citizen AN8232-53A, đường kính mặt 44 mm, bộ máy quartz (pin). Giá tham khảo tại Điện Máy Xanh / Thế Giới Di Động.",
       "image": "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/339902/citizen-an8232-53a-nam-1-638869908077463562.jpg",
-      "images": ["https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/339902/citizen-an8232-53a-nam-2-638869908084710759.jpg",
-        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/339902/citizen-an8232-53a-nam-3-638869908092074318.jpg"]
+      "images": [
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/339902/citizen-an8232-53a-nam-2-638869908084710759.jpg",
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/339902/citizen-an8232-53a-nam-3-638869908092074318.jpg"
+      ]
     },
     {
       "id": 85,
@@ -1924,16 +2040,20 @@
       "caseMaterial": "",
       "waterResistance": "",
       "strap": "",
-      "colors": ["Bạc"],
+      "colors": [
+        "Bạc"
+      ],
       "stock": 20,
       "rating": 4.5,
       "sold": 25,
       "featured": false,
       "description": "Đồng hồ Citizen NJ0080-50A, đường kính mặt 42 mm, bộ máy cơ tự động, kính Sapphire. Giá tham khảo tại Điện Máy Xanh / Thế Giới Di Động.",
       "image": "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/200950/citizen-nj0080-50a-trang-1-1-org.jpg",
-      "images": ["https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/200950/citizen-nj0080-50a-trang-2-1-org.jpg",
+      "images": [
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/200950/citizen-nj0080-50a-trang-2-1-org.jpg",
         "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/200950/citizen-nj0080-50a-trang-4-org.jpg",
-        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/200950/citizen-nj0080-50a-trang-14-org.jpg"]
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/200950/citizen-nj0080-50a-trang-14-org.jpg"
+      ]
     },
     {
       "id": 86,
@@ -1947,15 +2067,19 @@
       "caseMaterial": "",
       "waterResistance": "",
       "strap": "",
-      "colors": ["Đen"],
+      "colors": [
+        "Đen"
+      ],
       "stock": 20,
       "rating": 4.5,
       "sold": 12,
       "featured": false,
       "description": "Đồng hồ Citizen BI5095-05E, đường kính mặt 42 mm, bộ máy quartz (pin), kính khoáng. Giá tham khảo tại Điện Máy Xanh / Thế Giới Di Động.",
       "image": "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/237982/citizen-bi5095-05e-nam-1.jpg",
-      "images": ["https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/237982/citizen-bi5095-05e-nam-3.jpg",
-        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/237982/citizen-bi5095-05e-nam-2.jpg"]
+      "images": [
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/237982/citizen-bi5095-05e-nam-3.jpg",
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdn.tgdd.vn/Products/Images/7264/237982/citizen-bi5095-05e-nam-2.jpg"
+      ]
     },
     {
       "id": 87,
@@ -1969,7 +2093,9 @@
       "caseMaterial": "",
       "waterResistance": "",
       "strap": "",
-      "colors": ["Bạc Xanh"],
+      "colors": [
+        "Bạc Xanh"
+      ],
       "stock": 20,
       "rating": 4.5,
       "sold": 9,
@@ -1989,7 +2115,9 @@
       "caseMaterial": "",
       "waterResistance": "",
       "strap": "",
-      "colors": ["Bạc Cam"],
+      "colors": [
+        "Bạc Cam"
+      ],
       "stock": 20,
       "rating": 4.5,
       "sold": 7,
@@ -2009,16 +2137,20 @@
       "caseMaterial": "",
       "waterResistance": "",
       "strap": "",
-      "colors": ["Bạc Vàng"],
+      "colors": [
+        "Bạc Vàng"
+      ],
       "stock": 20,
       "rating": 4.5,
       "sold": 7,
       "featured": false,
       "description": "Đồng hồ Citizen AN8204-59X, đường kính mặt 46 mm, bộ máy quartz (pin), kính khoáng. Giá tham khảo tại Điện Máy Xanh / Thế Giới Di Động.",
       "image": "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340768/citizen-an8204-59x-nam-1-638900925689466418.jpg",
-      "images": ["https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340768/citizen-an8204-59x-nam-3-638900925696304365.jpg",
+      "images": [
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340768/citizen-an8204-59x-nam-3-638900925696304365.jpg",
         "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340768/citizen-an8204-59x-nam-4-638900925702592681.jpg",
-        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340768/citizen-an8204-59x-nam-5-638900925708295405.jpg"]
+        "https://img.tgdd.vn/imgt/ecom/f_webp,fit_outside,quality_100,s_1460x940/https://cdnv2.tgdd.vn/mwg-static/tgdd/Products/Images/7264/340768/citizen-an8204-59x-nam-5-638900925708295405.jpg"
+      ]
     },
     {
       "id": 90,
@@ -2032,15 +2164,19 @@
       "caseMaterial": "",
       "waterResistance": "",
       "strap": "",
-      "colors": ["Bạc Xanh"],
+      "colors": [
+        "Bạc Xanh"
+      ],
       "stock": 20,
       "rating": 4.5,
       "sold": 3,
       "featured": false,
       "description": "Đồng hồ Citizen AW1670-82L, đường kính mặt 41.5 mm, bộ máy eco-drive (năng lượng ánh sáng), kính khoáng. Giá tham khảo tại Điện Máy Xanh / Thế Giới Di Động.",
       "image": "https://product.hstatic.net/1000223154/product/aw1670-82l_20b9240904bc4f98a4c85355ab706eef_compact.jpg",
-      "images": ["https://product.hstatic.net/1000223154/product/191810591_4458904197487738_808253113487011423_n_b5486dc41d2c4ce8bd104637b8b7326c_compact.jpg",
-        "https://product.hstatic.net/1000223154/product/180790186_4458903797487778_4813860379077937575_n_faef345729a7476ab00de53f8e4a96be_compact.jpg"]
+      "images": [
+        "https://product.hstatic.net/1000223154/product/191810591_4458904197487738_808253113487011423_n_b5486dc41d2c4ce8bd104637b8b7326c_compact.jpg",
+        "https://product.hstatic.net/1000223154/product/180790186_4458903797487778_4813860379077937575_n_faef345729a7476ab00de53f8e4a96be_compact.jpg"
+      ]
     },
     {
       "id": 91,
@@ -2054,7 +2190,9 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "30 m",
       "strap": "Dây da",
-      "colors": ["Đen"],
+      "colors": [
+        "Đen"
+      ],
       "stock": 20,
       "rating": 4.5,
       "sold": 11,
@@ -2074,7 +2212,9 @@
       "caseMaterial": "Thép không gỉ",
       "waterResistance": "30 m",
       "strap": "Thép",
-      "colors": ["Bạc"],
+      "colors": [
+        "Bạc"
+      ],
       "stock": 20,
       "rating": 4.5,
       "sold": 5,
@@ -2094,7 +2234,9 @@
       "caseMaterial": "",
       "waterResistance": "30 m",
       "strap": "Dây da nâu",
-      "colors": ["Nâu"],
+      "colors": [
+        "Nâu"
+      ],
       "stock": 20,
       "rating": 4.5,
       "sold": 22,
@@ -2102,8 +2244,7 @@
       "description": "Đồng hồ cơ tự động (complications) mặt 41 mm, dây da nâu, mặt đen. Giá tham khảo từ desertcart.vn.",
       "image": "https://m.media-amazon.com/images/I/61GmLsg1wiL.jpg"
     }
-  ]
-,
+  ],
   "users": [
     {
       "id": 1,
@@ -2162,6 +2303,50 @@
       "paymentMethod": "bank",
       "status": "Đang xử lý",
       "createdAt": "2026-12-05T04:17:13.464Z"
+    },
+    {
+      "id": "DH1797517084173",
+      "userId": 1,
+      "items": [
+        {
+          "id": 2,
+          "name": "CASIO G-SHOCK GMC-2500D-1A2",
+          "brand": "Casio",
+          "category": "Đồng hồ thể thao",
+          "gender": "Nam",
+          "price": 10896000,
+          "originalPrice": 10896000,
+          "movement": "Quartz digital",
+          "caseMaterial": "Thép không gỉ",
+          "waterResistance": "200 m",
+          "strap": "Thép",
+          "colors": [
+            "Bạc Xanh"
+          ],
+          "stock": 18,
+          "rating": 4.7,
+          "sold": 132,
+          "featured": false,
+          "description": "Dòng G-SHOCK 2500 theo đuổi bản chất của vẻ đẹp đồng hồ với các chức năng cơ bản.",
+          "image": "https://casio.anhkhue.com/imageresize.php?path=https://cdn.hstatic.net/products/1000388227/gmc-2500d-1a2_2323f75b2434470ab3562b4e1404e7e3_large.png&q=100",
+          "images": [
+            "https://casio.anhkhue.com/imageresize.php?path=https://cdn.hstatic.net/products/1000388227/gmc-2500d-1a2_02_0c599d98b4124fa0a42e90740aaf8d9c_large.jpg&q=100",
+            "https://casio.anhkhue.com/imageresize.php?path=https://cdn.hstatic.net/products/1000388227/gmc-2500d-1a2_05_57ff0320f31f47eab8e85eddf10651e5_large.jpg&q=100"
+          ],
+          "quantity": 1
+        }
+      ],
+      "subtotal": 10896000,
+      "discount": 0,
+      "total": 10896000,
+      "shipping": {
+        "fullName": "Demo",
+        "phone": "0901234567",
+        "address": "123 Le Loi, City"
+      },
+      "paymentMethod": "bank",
+      "status": "Đang xử lý",
+      "createdAt": "2026-12-17T14:18:04.173Z"
     }
   ]
 }
