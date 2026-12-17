@@ -2257,6 +2257,12 @@
       "email": "haduyphamvo@gmail.com",
       "password": "123456",
       "id": 2
+    },
+    {
+      "fullName": "HThuong",
+      "email": "23130326@st.hcmuaf.edu.vn",
+      "password": "123456",
+      "id": 3
     }
   ],
   "orders": [
